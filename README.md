@@ -95,8 +95,9 @@ The following materials provide further details about FlameSense AI:
 - [Project Overview](notebooks/documentation/Project-Overview.md)
 - [Prototype Architecture](notebooks/documentation/FlameSense-AI-Architecture.png)
 - [Requirements and Methodology](notebooks/documentation/Requirements-and-Methodology.md)
-- [Functional Testing Results](testing/functional-test-results.md)
-- [Prototype Screenshots](screenshots/)
+- [Functional Testing Results](notebooks/testing/functional-test-results.md)
+- [Prototype Screenshots](notebooks/screenshots/)
+- [Project Presentation](notebooks/documentation/)
 
 ## Project Files
 
