@@ -88,7 +88,21 @@ Potential next steps include:
 - [NASA ACME Investigations](https://science.nasa.gov/biological-physical/investigations/acme/)
 - [NASA Studying Combustion and Fire Safety](https://www.nasa.gov/missions/station/iss-research/studying-combustion-and-fire-safety/)
 
----
+## 10. Project Documentation
+
+The following materials provide further details about FlameSense AI:
+
+- [Project Overview](notebooks/documentation/Project-Overview.md)
+- [Prototype Architecture](notebooks/documentation/FlameSense-AI-Architecture.png)
+- [Requirements and Methodology](notebooks/documentation/Requirements-and-Methodology.md)
+- [Functional Testing Results](testing/functional-test-results.md)
+- [Prototype Screenshots](screenshots/)
+
+## Project Files
+
+- [Submitted Jupyter Notebook](notebooks/)
+- [Project Presentation](notebooks/documentation/)
+
 
 **Project:** FlameSense AI
 **Challenge:** NASA International Space Apps Challenge 2026
